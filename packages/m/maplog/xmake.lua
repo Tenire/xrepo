@@ -4,6 +4,7 @@ package("maplog")
 
     add_urls("https://github.com/Tenire/maplog.git")
 
+    add_versions("v1.1.1", "941dba7299fb1a31fd798eaac8130574b2739cf1")
     add_versions("v1.1.0", "f25c3fe100bf4c88308782eb32cd4f7238614ded")
     add_versions("v1.0.1", "7726d604883eee8c6b02ee3851a92c37af7ec741")
 
